@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Atendimento - Clínica Médica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <img src="c:\Users\tarde.cetafaju\Downloads\clinica.jpg" >
+    <header>
+        <h1>Sistema de Atendimento - Clínica Médica</h1>
+        <div id="clock">00:00:00</div>
+    </header>
+
+    <main>
+        <section id="senha-atual">
+            <h2>Senha Atual</h2>
+            <div id="senha">N001</div>
+        </section>
+
+        <section id="fila-atual">
+            <h2>Fila Atual</h2>
+            <ul id="lista-fila"></ul>
+        </section>
+
+        <section id="ultimas-senhas">
+            <h2>Últimas Senhas Chamadas</h2>
+            <ul id="lista-ultimas"></ul>
+        </section>
+
+        <section id="relatorio-tma">
+            <h2>Relatório de TMA (Tempo Médio de Atendimento)</h2>
+            <p id="tma-display">N/A (aguarde mais atendimentos)</p>
+        </section>
+
+        <section id="agendamento-virtual">
+            <h2>Agendamento de Atendimento Virtual</h2>
+            <form id="form-agendamento">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" required>
+                <label for="data">Data:</label>
+                <input type="date" id="data" required>
+                <label for="hora">Hora:</label>
+                <input type="time" id="hora" required>
+                <button type="submit">Agendar</button>
+            </form>
+            <p id="confirmacao-agendamento"></p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
